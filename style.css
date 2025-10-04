@@ -1,0 +1,160 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f0f0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  display: flex;
+  gap: 20px;
+}
+
+.calculator {
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+}
+
+.display-row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+#display {
+  flex: 1;
+  height: 50px;
+  margin-bottom: 10px;
+  text-align: right;
+  font-size: 20px;
+  padding: 5px;
+}
+
+.theme-btn {
+  height: 50px;
+  width: 50px;
+  margin-bottom: 10px;
+  font-size: 20px;
+  background: #ddd;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.theme-btn:hover {
+  background: #bbb;
+}
+
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button {
+  padding: 15px;
+  font-size: 18px;
+  border: none;
+  background: #ddd;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #bbb;
+}
+
+/* History Panel */
+.history {
+  background: #f4f4f4;
+  padding: 12px;
+  border-radius: 8px;
+  width: 220px;
+  max-height: 350px;
+  overflow-y: auto;
+}
+
+.history h3 {
+  margin-top: 0;
+}
+
+#clearHistoryBtn {
+  background: crimson;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  margin-bottom: 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+#clearHistoryBtn:hover {
+  background: darkred;
+}
+
+.history ul {
+  list-style: none;
+  padding: 0;
+}
+
+.history li {
+  background: #ddd;
+  margin: 5px 0;
+  padding: 6px;
+  border-radius: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.history li span {
+  flex-grow: 1;
+  cursor: pointer;
+}
+
+.history li button {
+  background: crimson;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 2px 6px;
+  cursor: pointer;
+}
+
+.history li button:hover {
+  background: darkred;
+}
+
+/* Dark Mode */
+body.dark {
+  background: #121212;
+  color: #fff;
+}
+
+body.dark .calculator {
+  background: #222;
+  color: white;
+}
+
+body.dark button {
+  background: #333;
+  color: white;
+}
+
+body.dark button:hover {
+  background: #555;
+}
+
+body.dark .history {
+  background: #222;
+  color: #fff;
+}
+
+body.dark .history li {
+  background: #444;
+}
